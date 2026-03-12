@@ -1,35 +1,72 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Contact | SignalSurge B.V.</title>
-  <meta name="description" content="Contact SignalSurge B.V. for electrical, instrumentation, automation, offshore and 3D engineering support." />
-  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg" />
-  <link rel="stylesheet" href="assets/css/styles.css" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | SignalSurge</title>
+  <meta name="description" content="Contact SignalSurge for electrical, instrumentation, automation, offshore systems and 3D engineering support.">
+  <link rel="icon" type="image/png" href="assets/img/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/site.css">
+  
 </head>
 <body>
-<header class="topbar"><div class="container nav"><a class="brand" href="index.html"><img src="assets/img/signalsurge-logo.svg" alt="SignalSurge logo" /><div>SignalSurge<small>Engineering & Technical Solutions</small></div></a><button class="nav-toggle" aria-label="Open menu">☰</button><ul class="nav-links"><li><a href="index.html">Home</a></li><li><a href="services.html">Services</a></li><li><a href="sectors.html">Sectors</a></li><li><a href="projects.html">Projects</a></li><li><a href="3d-engineering.html">3D Engineering</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li></ul></div></header>
-<main>
-  <section class="page-hero"><div class="container"><div class="breadcrumbs"><a href="index.html">Home</a><span>•</span><span>Contact</span></div><span class="kicker">Contact</span><h1 class="section-title">Start a conversation about your project</h1><p class="section-copy">This page is kept simple for now so you can deploy quickly. You can later connect the form to Netlify Forms or your preferred CRM workflow.</p></div></section>
-  <section class="section-tight"><div class="container split">
-    <div class="card"><h3>Contact details</h3><div class="contact-card"><div class="contact-row"><div class="logo-mark">@</div><div><strong>Email</strong><span class="notice">info@signalsurge.nl</span></div></div><div class="contact-row"><div class="logo-mark">NL</div><div><strong>Location</strong><span class="notice">Netherlands</span></div></div><div class="contact-row"><div class="logo-mark">in</div><div><strong>LinkedIn</strong><span class="notice"><a href="https://www.linkedin.com/company/signalsurge/" target="_blank" rel="noreferrer">Company page</a> · <a href="https://www.linkedin.com/in/joji90/" target="_blank" rel="noreferrer">Founder profile</a></span></div></div></div></div>
-    <div class="card">
-      <h3>Netlify-ready contact form</h3>
-      <form name="contact" method="POST" data-netlify="true">
-        <input type="hidden" name="form-name" value="contact" />
-        <div class="feature-list">
-          <div class="feature-item"><label>Name<br /><input style="margin-top:8px;width:100%;padding:14px;border-radius:14px;border:1px solid rgba(255,255,255,.1);background:rgba(255,255,255,.06);color:#fff" type="text" name="name" required /></label></div>
-          <div class="feature-item"><label>Email<br /><input style="margin-top:8px;width:100%;padding:14px;border-radius:14px;border:1px solid rgba(255,255,255,.1);background:rgba(255,255,255,.06);color:#fff" type="email" name="email" required /></label></div>
-          <div class="feature-item"><label>Company<br /><input style="margin-top:8px;width:100%;padding:14px;border-radius:14px;border:1px solid rgba(255,255,255,.1);background:rgba(255,255,255,.06);color:#fff" type="text" name="company" /></label></div>
-          <div class="feature-item"><label>Project details<br /><textarea style="margin-top:8px;width:100%;min-height:160px;padding:14px;border-radius:14px;border:1px solid rgba(255,255,255,.1);background:rgba(255,255,255,.06);color:#fff" name="message" required></textarea></label></div>
-        </div>
-        <div class="btn-row"><button class="btn btn-primary" type="submit" style="border:none;cursor:pointer">Send enquiry</button></div>
-      </form>
+  <header class="topbar">
+    <div class="container nav">
+      <a class="brand" href="index.html">
+        <img src="assets/img/logo-dark.png" alt="SignalSurge logo">
+        <span class="brand-text">
+          <span class="brand-name">SignalSurge</span>
+          <span class="brand-tag">Engineering & Technical Solutions</span>
+        </span>
+      </a>
+      <nav class="menu"><a href="index.html" class="">Home</a><a href="services.html" class="">Services</a><a href="sectors.html" class="">Sectors</a><a href="projects.html" class="">Projects</a><a href="3d-engineering.html" class="">3D Engineering</a><a href="about.html" class="">About</a><a href="contact.html" class="active">Contact</a></nav>
+      <button class="menu-toggle" aria-label="Toggle navigation">☰</button>
     </div>
-  </div></section>
+  </header>
+  
+<main>
+  <section class="split-hero">
+    <div class="container page-hero">
+      <div class="breadcrumbs">Home • Contact</div>
+      <span class="pill">Contact</span>
+      <h1>Talk to SignalSurge about your next engineering scope.</h1>
+      <p>Use the form below for project discussions, engineering support enquiries or prototype-related requests.</p>
+    </div>
+  </section>
+  <section class="section">
+    <div class="container contact-grid">
+      <article class="card">
+        <h3>Contact details</h3>
+        <p><strong>Email:</strong> info@signalsurge.nl</p>
+        <p><strong>Location:</strong> Netherlands</p>
+        <p><strong>Website:</strong> signalsurge.nl</p>
+        <p class="small">This website package intentionally removes the founder LinkedIn link from the public navigation and contact CTAs, as requested.</p>
+      </article>
+      <article class="card">
+        <h3>Send a message</h3>
+        <form class="form" name="contact" method="POST" data-netlify="true">
+          <input type="hidden" name="form-name" value="contact">
+          <div><label for="name">Name</label><input id="name" name="name" required></div>
+          <div><label for="email">Email</label><input id="email" type="email" name="email" required></div>
+          <div><label for="company">Company</label><input id="company" name="company"></div>
+          <div><label for="scope">Project scope</label><select id="scope" name="scope"><option>Electrical engineering</option><option>Instrumentation engineering</option><option>Automation / control</option><option>CCTV / PAGA / FAS / FES</option><option>3D engineering / prototype</option><option>Other</option></select></div>
+          <div><label for="message">Message</label><textarea id="message" name="message" required></textarea></div>
+          <button class="btn btn-primary" type="submit">Send enquiry</button>
+        </form>
+      </article>
+    </div>
+  </section>
 </main>
-<footer class="site-footer"><div class="container footer-grid"><div><strong>SignalSurge B.V.</strong><br />Let’s talk about engineering support, offshore systems or 3D prototyping needs.</div><div class="footer-links"><a href="services.html">Services</a><a href="3d-engineering.html">3D Engineering</a><a href="about.html">About</a></div></div></footer>
-<script src="assets/js/app.js"></script>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>© 2026 SignalSurge B.V. • Electrical, Instrumentation, Automation & Technical Solutions</div>
+      <div>info@signalsurge.nl</div>
+    </div>
+  </footer>
+  <script src="assets/js/site.js"></script>
 </body>
 </html>

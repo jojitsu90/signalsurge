@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="120" viewBox="0 0 420 120">
+    <defs>
+      <linearGradient id="g" x1="0" x2="1">
+        <stop offset="0%" stop-color="#0f172a"/>
+        <stop offset="100%" stop-color="#111827"/>
+      </linearGradient>
+      <linearGradient id="accent" x1="0" x2="1">
+        <stop offset="0%" stop-color="#38bdf8"/>
+        <stop offset="100%" stop-color="#84cc16"/>
+      </linearGradient>
+    </defs>
+    <rect x="2" y="2" rx="24" ry="24" width="416" height="116" fill="url(#g)" stroke="#1f2a44" stroke-width="2"/>
+    <rect x="18" y="18" rx="14" ry="14" width="84" height="84" fill="#071326" stroke="#1e3a5f"/>
+    <path d="M34 66 L50 50 L66 58 L82 42" fill="none" stroke="url(#accent)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="34" cy="66" r="4" fill="#38bdf8"/><circle cx="50" cy="50" r="4" fill="#4ade80"/><circle cx="66" cy="58" r="4" fill="#84cc16"/><circle cx="82" cy="42" r="4" fill="#38bdf8"/>
+    <text x="122" y="57" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="26" fill="#f8fafc">DPS Engineering</text>
+    <text x="122" y="84" font-family="Segoe UI, Arial, sans-serif" font-weight="500" font-size="13" letter-spacing="2" fill="#94a3b8">CLIENT / PROJECT EXPERIENCE</text>
+    </svg>
