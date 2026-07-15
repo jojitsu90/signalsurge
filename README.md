@@ -20,6 +20,6 @@ This site is plain HTML/CSS/JS.
 - `assets/`
 
 ## Notes
-- Uses the provided SignalSurge logo image, cropped into dark/light variants
-- Founder LinkedIn link removed from public site
-- Client banner uses local branded wordmark badges
+- Logo image is used in dark/light variants
+- Client band uses locally generated text badges (no third-party brand assets)
+- Footer carries the trademark / non-endorsement notice; keep it on every page

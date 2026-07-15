@@ -36,6 +36,15 @@ img{max-width:100%;display:block}
   border-bottom:1px solid var(--line);
 }
 .nav{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:16px 0}
+.lang-switch{display:flex;align-items:center;gap:2px;margin-left:18px;flex:0 0 auto;
+  border:1px solid var(--line);border-radius:999px;padding:4px;background:rgba(255,255,255,.03)}
+.lang-switch a,.lang-switch .lang-current{
+  font-size:.78rem;font-weight:700;letter-spacing:.06em;line-height:1;
+  padding:6px 10px;border-radius:999px;text-decoration:none
+}
+.lang-switch a{color:#9fb6cd}
+.lang-switch a:hover{color:#fff;background:rgba(255,255,255,.07)}
+.lang-switch .lang-current{color:#04121f;background:#7fd7f5}
 .brand{display:flex;align-items:center;gap:14px;min-width:0}
 .brand img{height:56px;width:auto}
 .brand-text{display:flex;flex-direction:column;min-width:0}
@@ -91,9 +100,20 @@ img{max-width:100%;display:block}
 .card ul{margin:14px 0 0;padding-left:18px;color:#d8e6f7}
 .client-band{padding:18px 0 12px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:rgba(255,255,255,.02)}
 .logo-marquee{overflow:hidden;position:relative}
-.logo-track{display:flex;gap:18px;align-items:center;min-width:max-content;animation:marquee 34s linear infinite}
-.logo-track img{height:76px;width:auto;filter:drop-shadow(0 8px 20px rgba(0,0,0,.22))}
+/* No flex gap: each item carries its own trailing margin so the track is exactly
+   two identical halves and translateX(-50%) loops without a jump. */
+.logo-track{display:flex;align-items:center;min-width:max-content;animation:marquee 34s linear infinite}
+.logo-word{
+  font-size:1.45rem;font-weight:700;letter-spacing:-.015em;white-space:nowrap;
+  margin-right:52px;
+  color:#c3d6ea;opacity:.72;transition:opacity .2s ease,color .2s ease
+}
+.logo-word:hover{opacity:1;color:#fff}
 @keyframes marquee{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){
+  .logo-track{animation:none;flex-wrap:wrap;min-width:0;justify-content:center;row-gap:18px}
+  .logo-word[aria-hidden]{display:none}
+}
 .feature-box{
   padding:28px;border-radius:28px;border:1px solid rgba(57,199,255,.2);
   background:linear-gradient(135deg,rgba(57,199,255,.10),rgba(140,233,59,.09));
@@ -115,6 +135,8 @@ img{max-width:100%;display:block}
 .list-grid .card{padding:22px}
 .footer{padding:26px 0 40px;border-top:1px solid var(--line);color:#a8bfd8}
 .footer-grid{display:flex;justify-content:space-between;gap:20px;align-items:center}
+.footer-legal{margin-top:18px;padding-top:18px;border-top:1px solid var(--line)}
+.footer-legal p{font-size:.78rem;line-height:1.55;color:#6f8aa6;max-width:900px;margin:0}
 .form{display:grid;gap:14px}
 label{font-weight:700;font-size:.95rem}
 input,textarea,select{
@@ -123,6 +145,7 @@ input,textarea,select{
 }
 textarea{min-height:150px;resize:vertical}
 .small{font-size:.93rem;color:var(--muted)}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
 .kicker{font-weight:800;letter-spacing:.15em;color:#9ce7ff;text-transform:uppercase;font-size:.84rem}
 .logo-showcase{
   display:grid;grid-template-columns:repeat(2,1fr);gap:24px;align-items:center;

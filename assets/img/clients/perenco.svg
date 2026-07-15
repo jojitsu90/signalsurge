@@ -14,5 +14,5 @@
     <path d="M34 66 L50 50 L66 58 L82 42" fill="none" stroke="url(#accent)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
     <circle cx="34" cy="66" r="4" fill="#38bdf8"/><circle cx="50" cy="50" r="4" fill="#4ade80"/><circle cx="66" cy="58" r="4" fill="#84cc16"/><circle cx="82" cy="42" r="4" fill="#38bdf8"/>
     <text x="122" y="57" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="26" fill="#f8fafc">Perenco</text>
-    <text x="122" y="84" font-family="Segoe UI, Arial, sans-serif" font-weight="500" font-size="13" letter-spacing="2" fill="#94a3b8">CLIENT / PROJECT EXPERIENCE</text>
+    <text x="122" y="84" font-family="Segoe UI, Arial, sans-serif" font-weight="500" font-size="13" letter-spacing="2" fill="#94a3b8">PROJECT EXPERIENCE</text>
     </svg>

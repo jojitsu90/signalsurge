@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://signalsurge.nl/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://signalsurge.nl/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://signalsurge.nl/nl/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://signalsurge.nl/"/>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://signalsurge.nl/services.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://signalsurge.nl/services.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://signalsurge.nl/nl/services.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://signalsurge.nl/services.html"/>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://signalsurge.nl/sectors.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://signalsurge.nl/sectors.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://signalsurge.nl/nl/sectors.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://signalsurge.nl/sectors.html"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://signalsurge.nl/projects.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://signalsurge.nl/projects.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://signalsurge.nl/nl/projects.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://signalsurge.nl/projects.html"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://signalsurge.nl/3d-engineering.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://signalsurge.nl/3d-engineering.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://signalsurge.nl/nl/3d-engineering.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://signalsurge.nl/3d-engineering.html"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://signalsurge.nl/about.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://signalsurge.nl/about.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://signalsurge.nl/nl/about.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://signalsurge.nl/about.html"/>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://signalsurge.nl/contact.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://signalsurge.nl/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://signalsurge.nl/nl/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://signalsurge.nl/contact.html"/>
+    <priority>0.9</priority>
+  </url>
+</urlset>
